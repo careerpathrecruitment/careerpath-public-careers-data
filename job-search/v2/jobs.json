@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "id": "careerpath-job-search-v2",
-  "generatedAt": "2026-12-11T01:59:13.013Z",
-  "total": 683,
+  "generatedAt": "2026-12-11T07:06:31.540Z",
+  "total": 685,
   "jobs": [
     {
       "id": "Slt5rX0kd",
@@ -23,11 +23,11 @@
       "datePosted": "2026-12-10T19:30:28.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5998263440?se=NiZ7Pvf08RGfZN4W33RShQ&utm_medium=api&utm_source=5da5f1c6&v=39CAB25CB44A57E0C126F8C722D9155F71D83154",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5998263440?se=AF3fHir18RGBrfxuD8kt6Q&utm_medium=api&utm_source=5da5f1c6&v=39CAB25CB44A57E0C126F8C722D9155F71D83154",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "oPWWrrzuU",
@@ -51,8 +51,33 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5998237862?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
+    },
+    {
+      "id": "uJ1PW9JDw",
+      "slug": "ips-employment-specialist-mental-health-adzuna-5996775822",
+      "title": "IPS Employment Specialist (Mental Health)",
+      "employer": "Hillside Clubhouse",
+      "location": "London, UK",
+      "salary": "£36,881.66",
+      "salaryMin": 36881.66,
+      "salaryMax": 36881.66,
+      "salaryPeriod": null,
+      "careerArea": "Employment Advice & Support",
+      "programme": "IPS / Supported Employment",
+      "employmentType": "Not specified",
+      "workingPattern": "Other",
+      "summary": "IPS Employment Specialist (Mental Health) opportunity with Hillside Clubhouse, supporting people into sustainable employment through IPS or supported employment delivery. Based in London, UK.",
+      "description": "Job description Hillside Clubhouse is recruiting three IPS Employment Specialist to join our dynamic Islington team, supporting people with mental health conditions to gain and retain employment. The IPS Employment Specialists within the Islington IPS Service work within the nationally recognised IPS (Individual Placement and Support) model within NHS secondary and primary care mental health teams, based in the heart of Islington. We believe diverse teams create better outcomes for the people w…",
+      "datePosted": "2026-12-10T02:06:06.000Z",
+      "datePostedBasis": "source",
+      "closingDate": null,
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5996775822?se=wkDPRyr18RG54YGDmfflhw&utm_medium=api&utm_source=5da5f1c6&v=6406C1FBBD14B91EAB82BD605CED9E90E4EEA9C6",
+      "source": "Adzuna",
+      "careerPathVacancy": false,
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "GvBPD1sxc",
@@ -230,6 +255,31 @@
       "lastSynced": "2026-12-09T22:28:55.308Z"
     },
     {
+      "id": "tlw70wbpM",
+      "slug": "employment-specialist-adzuna-5995297135",
+      "title": "Employment Specialist",
+      "employer": "Hestia",
+      "location": "London, UK",
+      "salary": "£35,542.49",
+      "salaryMin": 35542.49,
+      "salaryMax": 35542.49,
+      "salaryPeriod": null,
+      "careerArea": "Employment Advice & Support",
+      "programme": "IPS / Supported Employment",
+      "employmentType": "Not specified",
+      "workingPattern": "Other",
+      "summary": "Employment Specialist opportunity with Hestia, supporting people into sustainable employment through IPS or supported employment delivery. Based in London, UK.",
+      "description": "At Hestia, we are guided by our core values and are dedicated to fostering an equitable, diverse, and inclusive organisation. Our mission is to empower individuals to rebuild their lives and achieve independence. Right now, we are looking for a Employment Specialist to play a pivotal role in our Employment Service in Redbridge. Sounds great, what will I be doing? As an Employment Specialist, you will manage a caseload of clients and apply the principles of Individual Placement and Support (IPS)…",
+      "datePosted": "2026-12-09T01:56:57.000Z",
+      "datePostedBasis": "source",
+      "closingDate": null,
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5995297135?se=AF3fHir18RGBrfxuD8kt6Q&utm_medium=api&utm_source=5da5f1c6&v=479A70083DAE5BCDEE54102D1959EDD2AFA203C9",
+      "source": "Adzuna",
+      "careerPathVacancy": false,
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
+    },
+    {
       "id": "aUwZYDwF2",
       "slug": "functional-skills-tutor-reed-57497797",
       "title": "Functional Skills Tutor",
@@ -398,11 +448,11 @@
       "datePosted": "2026-12-08T07:29:34.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5994280788?se=ruAOc_f08RG-J7Typu4gbw&utm_medium=api&utm_source=5da5f1c6&v=254DDA6B4DB221A0E78954F993DA44C9509514A4",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5994280788?se=yt-FUyr18RGBrfxuD8kt6Q&utm_medium=api&utm_source=5da5f1c6&v=254DDA6B4DB221A0E78954F993DA44C9509514A4",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "DVvGdMRIr",
@@ -723,11 +773,11 @@
       "datePosted": "2026-12-06T07:28:01.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5992093614?se=NiZ7Pvf08RGfZN4W33RShQ&utm_medium=api&utm_source=5da5f1c6&v=58B86FA3DEEA2BDB0371E1CAD01EC515864BA0E2",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5992093614?se=AF3fHir18RGBrfxuD8kt6Q&utm_medium=api&utm_source=5da5f1c6&v=58B86FA3DEEA2BDB0371E1CAD01EC515864BA0E2",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "hGJoCcqNF",
@@ -1398,11 +1448,11 @@
       "datePosted": "2026-12-03T19:28:53.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988450956?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=D7859EFEE4FF6578C44B4B80730F7DCE6669596C",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988450956?se=wkDPRyr18RG54YGDmfflhw&utm_medium=api&utm_source=5da5f1c6&v=D7859EFEE4FF6578C44B4B80730F7DCE6669596C",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "gGo_fqhzb",
@@ -1498,11 +1548,11 @@
       "datePosted": "2026-12-03T19:27:37.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988447931?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=1587CE6314DC9E6EAAFF76A74F1F4BE5DD9A10D6",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988447931?se=wkDPRyr18RG54YGDmfflhw&utm_medium=api&utm_source=5da5f1c6&v=1587CE6314DC9E6EAAFF76A74F1F4BE5DD9A10D6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "BgtZ082ib",
@@ -1548,11 +1598,11 @@
       "datePosted": "2026-12-03T19:27:26.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988447543?se=OpPZVff08RGixoq3pHH4MA&utm_medium=api&utm_source=5da5f1c6&v=5A07E46723865B340C10F570417D93099AACAA46",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988447543?se=9vtpNir18RG-J7Typu4gbw&utm_medium=api&utm_source=5da5f1c6&v=5A07E46723865B340C10F570417D93099AACAA46",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "lHAoqSKmO",
@@ -1573,11 +1623,11 @@
       "datePosted": "2026-12-03T19:27:14.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988447012?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=BC8C915F083BE4593E785DBBF59C647CCF323A37",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988447012?se=wkDPRyr18RG54YGDmfflhw&utm_medium=api&utm_source=5da5f1c6&v=BC8C915F083BE4593E785DBBF59C647CCF323A37",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "eRteZPOSQ",
@@ -1648,11 +1698,11 @@
       "datePosted": "2026-12-03T19:26:17.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988443950?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=3AD543069D538FB4F3972F1AD4F8377159EF2D80",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988443950?se=wkDPRyr18RG54YGDmfflhw&utm_medium=api&utm_source=5da5f1c6&v=3AD543069D538FB4F3972F1AD4F8377159EF2D80",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "nKIljDkfy",
@@ -1698,11 +1748,11 @@
       "datePosted": "2026-12-03T19:26:17.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988443967?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=5F6BDA96C03DDC331CA8D7CF802E03554033C0D7",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988443967?se=wkDPRyr18RG54YGDmfflhw&utm_medium=api&utm_source=5da5f1c6&v=5F6BDA96C03DDC331CA8D7CF802E03554033C0D7",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "CuIcaHQAB",
@@ -1798,11 +1848,11 @@
       "datePosted": "2026-12-03T19:25:33.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988441895?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=AA46BB776BCE539F75E67F35EF6BD94FFC0AF852",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988441895?se=wkDPRyr18RG54YGDmfflhw&utm_medium=api&utm_source=5da5f1c6&v=AA46BB776BCE539F75E67F35EF6BD94FFC0AF852",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "Lp1jTKggX",
@@ -1948,11 +1998,11 @@
       "datePosted": "2026-12-03T06:31:54.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5987414916?utm_medium=api&utm_source=5da5f1c6",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5987414916?se=TlZOWSr18RG-J7Typu4gbw&utm_medium=api&utm_source=5da5f1c6&v=9DABFB2AD4E6364610C780660618FA1DD247CE53",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "b9Cbufjrh",
@@ -2451,8 +2501,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5984877500?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "su9UapQuf",
@@ -2648,11 +2698,11 @@
       "datePosted": "2026-12-01T03:02:37.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5983819452?utm_medium=api&utm_source=5da5f1c6",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5983819452?se=9vtpNir18RG-J7Typu4gbw&utm_medium=api&utm_source=5da5f1c6&v=E7C263886420E84EFACFA3704A71DC7515E66F8E",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "JwJQu4w7l",
@@ -2998,11 +3048,11 @@
       "datePosted": "2026-11-30T13:16:45.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5983357776?se=OpPZVff08RGixoq3pHH4MA&utm_medium=api&utm_source=5da5f1c6&v=882FCFCC6F7FA1C153630C4F4F75F8FF02A3FD23",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5983357776?se=9vtpNir18RG-J7Typu4gbw&utm_medium=api&utm_source=5da5f1c6&v=882FCFCC6F7FA1C153630C4F4F75F8FF02A3FD23",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "MXaKbIe8I",
@@ -3073,11 +3123,11 @@
       "datePosted": "2026-11-30T13:14:24.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5983352582?se=Znb9T_f08RGQn8tjRy6Pgw&utm_medium=api&utm_source=5da5f1c6&v=A54987DC1ECAD477D4209BECC829B9561B875EB7",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5983352582?se=Ri5hMCr18RGEKqm76kHiCg&utm_medium=api&utm_source=5da5f1c6&v=A54987DC1ECAD477D4209BECC829B9561B875EB7",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "J22MTvMEB",
@@ -3576,8 +3626,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5980854096?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "WCs4h8j7R",
@@ -3823,11 +3873,11 @@
       "datePosted": "2026-11-26T19:08:20.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5979967552?se=Znb9T_f08RGQn8tjRy6Pgw&utm_medium=api&utm_source=5da5f1c6&v=A8171A975015CF21315EA6C49C52915955BD66A8",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5979967552?se=Ri5hMCr18RGEKqm76kHiCg&utm_medium=api&utm_source=5da5f1c6&v=A8171A975015CF21315EA6C49C52915955BD66A8",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "RZ4GYsuLR",
@@ -3998,11 +4048,11 @@
       "datePosted": "2026-11-26T11:50:05.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5979549621?utm_medium=api&utm_source=5da5f1c6",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5979549621?se=ML8hTyr18RGsCakKyoKxvg&utm_medium=api&utm_source=5da5f1c6&v=963909B8DDA7AD87040B59E074AAC6AFC1FCCECA",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "ifrJYOsdY",
@@ -4201,8 +4251,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5978206530?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "FHZSkopgk",
@@ -4226,8 +4276,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5978202486?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "f6GdBhJWI",
@@ -4526,8 +4576,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5977269517?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "ElI14Sk31",
@@ -4548,11 +4598,11 @@
       "datePosted": "2026-11-24T12:55:24.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5977114985?se=Znb9T_f08RGQn8tjRy6Pgw&utm_medium=api&utm_source=5da5f1c6&v=54636675AE099A99247616827CC9F580BE05961A",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5977114985?se=Ri5hMCr18RGEKqm76kHiCg&utm_medium=api&utm_source=5da5f1c6&v=54636675AE099A99247616827CC9F580BE05961A",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "hG1RYVl7D",
@@ -4726,8 +4776,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5976362261?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "kBwPifFSe",
@@ -4798,11 +4848,11 @@
       "datePosted": "2026-11-23T18:50:08.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5976361969?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=7A9F1E54DB3D19409DE6526F235B510ED6BE7EA7",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5976361969?se=wkDPRyr18RG54YGDmfflhw&utm_medium=api&utm_source=5da5f1c6&v=7A9F1E54DB3D19409DE6526F235B510ED6BE7EA7",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "lOdbmwSk0",
@@ -5401,8 +5451,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5973918846?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "esaEkQN12",
@@ -5551,8 +5601,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5973012849?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "lKEVXlp95",
@@ -5623,11 +5673,11 @@
       "datePosted": "2026-11-20T08:34:55.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5972682386?se=8kk6uR_08RGlS_ufbkt3EA&utm_medium=api&utm_source=5da5f1c6&v=93848C62621A2177112FFD58847E2B832EE867B6",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5972682386?se=wkDPRyr18RG54YGDmfflhw&utm_medium=api&utm_source=5da5f1c6&v=93848C62621A2177112FFD58847E2B832EE867B6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "y5bDzMl5t",
@@ -6698,11 +6748,11 @@
       "datePosted": "2026-11-16T19:25:48.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5968066405?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=C0A5387C57C5C40D3D1E771EF3A2222B3B3CF5F8",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5968066405?se=wkDPRyr18RG54YGDmfflhw&utm_medium=api&utm_source=5da5f1c6&v=C0A5387C57C5C40D3D1E771EF3A2222B3B3CF5F8",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "ouOk0m_ho",
@@ -6973,11 +7023,11 @@
       "datePosted": "2026-11-16T11:56:11.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5967700270?se=-EV0d_f08RGfZN4W33RShQ&utm_medium=api&utm_source=5da5f1c6&v=78F1130FC0F5E4B58F5271CDCF9048C53DDFC60E",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5967700270?se=VMvZVyr18RG_U_puPDioaw&utm_medium=api&utm_source=5da5f1c6&v=78F1130FC0F5E4B58F5271CDCF9048C53DDFC60E",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "kMspo2wQe",
@@ -6998,11 +7048,11 @@
       "datePosted": "2026-11-16T11:56:11.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5967700272?se=-EV0d_f08RGfZN4W33RShQ&utm_medium=api&utm_source=5da5f1c6&v=213E6B83702DEBBF6D4F0EDE6C26101D644F5DDF",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5967700272?se=VMvZVyr18RG_U_puPDioaw&utm_medium=api&utm_source=5da5f1c6&v=213E6B83702DEBBF6D4F0EDE6C26101D644F5DDF",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "tl99PqiIe",
@@ -7048,11 +7098,11 @@
       "datePosted": "2026-11-16T11:54:33.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5967699806?se=-EV0d_f08RGfZN4W33RShQ&utm_medium=api&utm_source=5da5f1c6&v=FD52EFFEB178ADDA95ED99256B0F537194755D0C",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5967699806?se=VMvZVyr18RG_U_puPDioaw&utm_medium=api&utm_source=5da5f1c6&v=FD52EFFEB178ADDA95ED99256B0F537194755D0C",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "qe9suWQHo",
@@ -7451,8 +7501,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5965404524?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "xW_SgFuxI",
@@ -7923,11 +7973,11 @@
       "datePosted": "2026-11-12T13:39:22.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5963195910?utm_medium=api&utm_source=5da5f1c6",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5963195910?se=ML8hTyr18RGsCakKyoKxvg&utm_medium=api&utm_source=5da5f1c6&v=07BC1F967780956B69120056CBFBFD71C4DBD378",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "DDDcPjI1y",
@@ -8576,8 +8626,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5960209598?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-11T00:12:45.347Z",
-      "lastSynced": "2026-12-11T00:12:45.347Z"
+      "lastChecked": "2026-12-11T06:17:23.839Z",
+      "lastSynced": "2026-12-11T06:17:23.839Z"
     },
     {
       "id": "oowEHclkP",
