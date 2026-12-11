@@ -1,9 +1,59 @@
 {
   "schemaVersion": 1,
   "id": "careerpath-job-search-v2",
-  "generatedAt": "2026-12-10T05:00:41.147Z",
-  "total": 680,
+  "generatedAt": "2026-12-11T01:59:13.013Z",
+  "total": 683,
   "jobs": [
+    {
+      "id": "Slt5rX0kd",
+      "slug": "employment-specialist-adzuna-5998263440",
+      "title": "Employment Specialist",
+      "employer": "The NR5 Project; T/A Future Projects",
+      "location": "Norwich, with travel across Norwich and North Norfolk Hours: 37 per week, Mon to",
+      "salary": "£29,928.09",
+      "salaryMin": 29928.09,
+      "salaryMax": 29928.09,
+      "salaryPeriod": null,
+      "careerArea": "Employment Advice & Support",
+      "programme": "Connect to Work",
+      "employmentType": "Contract",
+      "workingPattern": "Other",
+      "summary": "Employment Specialist opportunity with The NR5 Project; T/A Future Projects, supporting people into sustainable employment through Connect to Work. Based in Norwich, with travel across Norwich and North Norfolk Hours: 37 per week, Mon to.",
+      "description": "Employment Specialist (Connect to Work) Location: Norwich, with travel across Norwich and North Norfolk Hours: 37 per week, Mon to Fri with some evenings and weekends (subject to Four Day Week scheme following 6 months in post) Contract: 1 year fixed term, with extension subject to funding Salary: £29,970 pa Leave: 25 days p.a. bank holidays Application Deadline: Wednesday 6th January 2027 Interv",
+      "datePosted": "2026-12-10T19:30:28.000Z",
+      "datePostedBasis": "source",
+      "closingDate": null,
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5998263440?se=NiZ7Pvf08RGfZN4W33RShQ&utm_medium=api&utm_source=5da5f1c6&v=39CAB25CB44A57E0C126F8C722D9155F71D83154",
+      "source": "Adzuna",
+      "careerPathVacancy": false,
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
+    },
+    {
+      "id": "oPWWrrzuU",
+      "slug": "employment-specialist-connect-to-work-programme-adzuna-5998237862",
+      "title": "Employment Specialist (Connect to Work Programme)",
+      "employer": "Adecco",
+      "location": "Wandsworth, South West London",
+      "salary": "£43,035",
+      "salaryMin": 43035,
+      "salaryMax": 43035,
+      "salaryPeriod": null,
+      "careerArea": "Employment Advice & Support",
+      "programme": "Connect to Work",
+      "employmentType": "Permanent",
+      "workingPattern": "Other",
+      "summary": "Employment Specialist (Connect to Work Programme) opportunity with Adecco, supporting people into sustainable employment through Connect to Work. Based in Wandsworth, South West London.",
+      "description": "Employment Advisor (Connect to Work Programme) Location: Falcon Road, London (Hybrid - minimum 3 days per week in the office or community) Rate: £20.69 per hour PAYE / £26.98 per hour Umbrella Contract: 2-3 Months Initially Start Date: ASAP Are you passionate about helping people overcome barriers to employment and achieve sustainable career outcomes? Our client is seeking an experienced Employment Advisor to join its growing Connect to Work Programme. This is an opportunity to make a meani…",
+      "datePosted": "2026-12-10T18:13:29.000Z",
+      "datePostedBasis": "source",
+      "closingDate": null,
+      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5998237862?utm_medium=api&utm_source=5da5f1c6",
+      "source": "Adzuna",
+      "careerPathVacancy": false,
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
+    },
     {
       "id": "GvBPD1sxc",
       "slug": "employment-specialist-connect-to-work-programme-adzuna-5996339336",
@@ -13,7 +63,7 @@
       "salary": "£20.69 per hour PAYE / £26.98 per hour umbrella",
       "salaryMin": 20.69,
       "salaryMax": 20.69,
-      "salaryPeriod": "hourly",
+      "salaryPeriod": "hour",
       "careerArea": "Employment Advice & Support",
       "programme": "Connect to Work",
       "employmentType": "Temporary",
@@ -348,11 +398,11 @@
       "datePosted": "2026-12-08T07:29:34.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5994280788?se=hoz4xB_08RGlS_ufbkt3EA&utm_medium=api&utm_source=5da5f1c6&v=254DDA6B4DB221A0E78954F993DA44C9509514A4",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5994280788?se=ruAOc_f08RG-J7Typu4gbw&utm_medium=api&utm_source=5da5f1c6&v=254DDA6B4DB221A0E78954F993DA44C9509514A4",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "DVvGdMRIr",
@@ -673,11 +723,11 @@
       "datePosted": "2026-12-06T07:28:01.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5992093614?se=9g5okB_08RGNn_YXQS4WYQ&utm_medium=api&utm_source=5da5f1c6&v=58B86FA3DEEA2BDB0371E1CAD01EC515864BA0E2",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5992093614?se=NiZ7Pvf08RGfZN4W33RShQ&utm_medium=api&utm_source=5da5f1c6&v=58B86FA3DEEA2BDB0371E1CAD01EC515864BA0E2",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "hGJoCcqNF",
@@ -1348,11 +1398,11 @@
       "datePosted": "2026-12-03T19:28:53.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988450956?se=8kk6uR_08RGlS_ufbkt3EA&utm_medium=api&utm_source=5da5f1c6&v=D7859EFEE4FF6578C44B4B80730F7DCE6669596C",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988450956?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=D7859EFEE4FF6578C44B4B80730F7DCE6669596C",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "gGo_fqhzb",
@@ -1448,11 +1498,11 @@
       "datePosted": "2026-12-03T19:27:37.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988447931?se=8kk6uR_08RGlS_ufbkt3EA&utm_medium=api&utm_source=5da5f1c6&v=1587CE6314DC9E6EAAFF76A74F1F4BE5DD9A10D6",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988447931?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=1587CE6314DC9E6EAAFF76A74F1F4BE5DD9A10D6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "BgtZ082ib",
@@ -1498,11 +1548,11 @@
       "datePosted": "2026-12-03T19:27:26.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988447543?se=OO7Fpx_08RGlS_ufbkt3EA&utm_medium=api&utm_source=5da5f1c6&v=5A07E46723865B340C10F570417D93099AACAA46",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988447543?se=OpPZVff08RGixoq3pHH4MA&utm_medium=api&utm_source=5da5f1c6&v=5A07E46723865B340C10F570417D93099AACAA46",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "lHAoqSKmO",
@@ -1523,11 +1573,11 @@
       "datePosted": "2026-12-03T19:27:14.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988447012?se=8kk6uR_08RGlS_ufbkt3EA&utm_medium=api&utm_source=5da5f1c6&v=BC8C915F083BE4593E785DBBF59C647CCF323A37",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988447012?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=BC8C915F083BE4593E785DBBF59C647CCF323A37",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "eRteZPOSQ",
@@ -1598,11 +1648,11 @@
       "datePosted": "2026-12-03T19:26:17.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988443950?se=8kk6uR_08RGlS_ufbkt3EA&utm_medium=api&utm_source=5da5f1c6&v=3AD543069D538FB4F3972F1AD4F8377159EF2D80",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988443950?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=3AD543069D538FB4F3972F1AD4F8377159EF2D80",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "nKIljDkfy",
@@ -1648,11 +1698,11 @@
       "datePosted": "2026-12-03T19:26:17.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988443967?se=8kk6uR_08RGlS_ufbkt3EA&utm_medium=api&utm_source=5da5f1c6&v=5F6BDA96C03DDC331CA8D7CF802E03554033C0D7",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988443967?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=5F6BDA96C03DDC331CA8D7CF802E03554033C0D7",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "CuIcaHQAB",
@@ -1748,11 +1798,11 @@
       "datePosted": "2026-12-03T19:25:33.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988441895?se=8kk6uR_08RGlS_ufbkt3EA&utm_medium=api&utm_source=5da5f1c6&v=AA46BB776BCE539F75E67F35EF6BD94FFC0AF852",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988441895?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=AA46BB776BCE539F75E67F35EF6BD94FFC0AF852",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "Lp1jTKggX",
@@ -1898,11 +1948,11 @@
       "datePosted": "2026-12-03T06:31:54.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5987414916?se=kEjXyh_08RG7mtcjScRe8g&utm_medium=api&utm_source=5da5f1c6&v=9DABFB2AD4E6364610C780660618FA1DD247CE53",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5987414916?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "b9Cbufjrh",
@@ -2401,8 +2451,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5984877500?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "su9UapQuf",
@@ -2598,11 +2648,11 @@
       "datePosted": "2026-12-01T03:02:37.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5983819452?se=OO7Fpx_08RGlS_ufbkt3EA&utm_medium=api&utm_source=5da5f1c6&v=E7C263886420E84EFACFA3704A71DC7515E66F8E",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5983819452?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "JwJQu4w7l",
@@ -2948,11 +2998,11 @@
       "datePosted": "2026-11-30T13:16:45.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5983357776?se=OO7Fpx_08RGlS_ufbkt3EA&utm_medium=api&utm_source=5da5f1c6&v=882FCFCC6F7FA1C153630C4F4F75F8FF02A3FD23",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5983357776?se=OpPZVff08RGixoq3pHH4MA&utm_medium=api&utm_source=5da5f1c6&v=882FCFCC6F7FA1C153630C4F4F75F8FF02A3FD23",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "MXaKbIe8I",
@@ -3023,11 +3073,11 @@
       "datePosted": "2026-11-30T13:14:24.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5983352582?se=3tzcoR_08RGlS_ufbkt3EA&utm_medium=api&utm_source=5da5f1c6&v=A54987DC1ECAD477D4209BECC829B9561B875EB7",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5983352582?se=Znb9T_f08RGQn8tjRy6Pgw&utm_medium=api&utm_source=5da5f1c6&v=A54987DC1ECAD477D4209BECC829B9561B875EB7",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "J22MTvMEB",
@@ -3480,6 +3530,81 @@
       "lastSynced": "2026-12-09T22:30:14.579Z"
     },
     {
+      "id": "wOlCr5lTc",
+      "slug": "ips-employment-specialist-adzuna-5950685184",
+      "title": "IPS Employment Specialist",
+      "employer": "Ad Warrior Ltd",
+      "location": "Medway",
+      "salary": "£0 - £30,000",
+      "salaryMin": 0,
+      "salaryMax": 30000,
+      "salaryPeriod": "annual",
+      "careerArea": "Employment Advice & Support",
+      "programme": "IPS / Supported Employment",
+      "employmentType": "Not specified",
+      "workingPattern": "Other",
+      "summary": "IPS Employment Specialist opportunity with Ad Warrior Ltd, supporting people into sustainable employment through IPS or supported employment delivery. Based in Medway.",
+      "description": "IPS Employment Specialist: North Kent Medway &amp; Gravesham Location: Medway Salary: Up to £30,000 per annum (depending on experience) About The Role Are you passionate about helping people unlock their potential through meaningful employment? We’re looking for a motivated Employment Specialist to support people living with mental health conditions, long-term physical health conditions, or disabilities to move into work that suits their skills, strengths, and ambitions. Working across [Medway and …",
+      "datePosted": "2026-11-27T14:52:52.000Z",
+      "datePostedBasis": "source",
+      "closingDate": null,
+      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5980854080?utm_medium=api&utm_source=5da5f1c6",
+      "source": "Adzuna",
+      "careerPathVacancy": false,
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
+    },
+    {
+      "id": "Yf7vod6Dx",
+      "slug": "ips-employment-specialist-adzuna-5980854096",
+      "title": "IPS Employment Specialist",
+      "employer": "Ad Warrior Ltd",
+      "location": "Folkestone, Kent",
+      "salary": "£0 - £30,000",
+      "salaryMin": 0,
+      "salaryMax": 30000,
+      "salaryPeriod": "annual",
+      "careerArea": "Employment Advice & Support",
+      "programme": "IPS / Supported Employment",
+      "employmentType": "Not specified",
+      "workingPattern": "Other",
+      "summary": "IPS Employment Specialist opportunity with Ad Warrior Ltd, supporting people into sustainable employment through IPS or supported employment delivery. Based in Folkestone, Kent.",
+      "description": "IPS Employment Specialist: Dover, Folkestone and Hythe Location: Folkestone Salary: Up to £30,000 per annum (depending on experience) About The Role Are you passionate about helping people unlock their potential through meaningful employment? We’re looking for a motivated Employment Specialist to support people living with mental health conditions, long-term physical health conditions, or disabilities to move into work that suits their skills, strengths, and ambitions. Working across [Medway an…",
+      "datePosted": "2026-11-27T14:52:52.000Z",
+      "datePostedBasis": "source",
+      "closingDate": null,
+      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5980854096?utm_medium=api&utm_source=5da5f1c6",
+      "source": "Adzuna",
+      "careerPathVacancy": false,
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
+    },
+    {
+      "id": "WCs4h8j7R",
+      "slug": "ips-employment-specialist-adzuna-5980854089",
+      "title": "IPS Employment Specialist",
+      "employer": "Ad Warrior Ltd",
+      "location": "Thanet",
+      "salary": "£26,000 - £30,000",
+      "salaryMin": 26000,
+      "salaryMax": 30000,
+      "salaryPeriod": null,
+      "careerArea": "Employment Advice & Support",
+      "programme": "IPS / Supported Employment",
+      "employmentType": "Not specified",
+      "workingPattern": "Other",
+      "summary": "IPS Employment Specialist opportunity with Ad Warrior Ltd, supporting people into sustainable employment through IPS or supported employment delivery. Based in Thanet.",
+      "description": "IPS Employment Specialist: Thanet Location: Thanet Salary: £26,000 - £30,000 DOE About The Role Are you passionate about helping people unlock their potential through meaningful employment? We’re looking for a motivated Employment Specialist to support people living with mental health conditions, long-term physical health conditions, or disabilities to move into work that suits their skills, strengths, and ambitions. Working across [Medway and Gravesham/Thanet/Dover, Folkestone and Hythe] , you…",
+      "datePosted": "2026-11-27T14:52:52.000Z",
+      "datePostedBasis": "source",
+      "closingDate": null,
+      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5980854089?utm_medium=api&utm_source=5da5f1c6",
+      "source": "Adzuna",
+      "careerPathVacancy": false,
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
+    },
+    {
       "id": "E3YY568Nc",
       "slug": "sen-functional-skills-tutor-adzuna-5980708839",
       "title": "SEN Functional Skills Tutor",
@@ -3680,6 +3805,31 @@
       "lastSynced": "2026-12-09T22:28:55.308Z"
     },
     {
+      "id": "LurYArBuO",
+      "slug": "employment-adviser-adzuna-5979967552",
+      "title": "Employment Adviser",
+      "employer": "CityWorx",
+      "location": "High Barnet, Barnet",
+      "salary": "£28,000 - £30,000",
+      "salaryMin": 28000,
+      "salaryMax": 30000,
+      "salaryPeriod": null,
+      "careerArea": "Employment Advice & Support",
+      "programme": "Other Employability",
+      "employmentType": "Not specified",
+      "workingPattern": "Other",
+      "summary": "Employment Adviser opportunity with CityWorx, supporting people towards sustainable employment. Based in High Barnet, Barnet.",
+      "description": "We are working in partnership with a leading Welfare to Work provider to recruit an experienced Employment Adviser. This is an opportunity to join an established organisation supporting unemployed individuals and those facing barriers to employment to secure sustainable work. The successful candidate will manage a varied caseload, providing tailored employment support, guidance and practical assistance to help individuals overcome barriers, develop their employability skills and move into susta…",
+      "datePosted": "2026-11-26T19:08:20.000Z",
+      "datePostedBasis": "source",
+      "closingDate": null,
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5979967552?se=Znb9T_f08RGQn8tjRy6Pgw&utm_medium=api&utm_source=5da5f1c6&v=A8171A975015CF21315EA6C49C52915955BD66A8",
+      "source": "Adzuna",
+      "careerPathVacancy": false,
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
+    },
+    {
       "id": "RZ4GYsuLR",
       "slug": "functional-skills-tutor-adzuna-5979877604",
       "title": "Functional Skills Tutor",
@@ -3848,11 +3998,11 @@
       "datePosted": "2026-11-26T11:50:05.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5979549621?se=OIeRwB_08RGcb_VXqF0NdQ&utm_medium=api&utm_source=5da5f1c6&v=963909B8DDA7AD87040B59E074AAC6AFC1FCCECA",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5979549621?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "ifrJYOsdY",
@@ -4051,8 +4201,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5978206530?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "FHZSkopgk",
@@ -4076,8 +4226,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5978202486?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "f6GdBhJWI",
@@ -4376,8 +4526,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5977269517?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "ElI14Sk31",
@@ -4398,11 +4548,11 @@
       "datePosted": "2026-11-24T12:55:24.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5977114985?se=3tzcoR_08RGlS_ufbkt3EA&utm_medium=api&utm_source=5da5f1c6&v=54636675AE099A99247616827CC9F580BE05961A",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5977114985?se=Znb9T_f08RGQn8tjRy6Pgw&utm_medium=api&utm_source=5da5f1c6&v=54636675AE099A99247616827CC9F580BE05961A",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "hG1RYVl7D",
@@ -4576,8 +4726,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5976362261?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "kBwPifFSe",
@@ -4648,11 +4798,11 @@
       "datePosted": "2026-11-23T18:50:08.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5976361969?se=8kk6uR_08RGlS_ufbkt3EA&utm_medium=api&utm_source=5da5f1c6&v=7A9F1E54DB3D19409DE6526F235B510ED6BE7EA7",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5976361969?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=7A9F1E54DB3D19409DE6526F235B510ED6BE7EA7",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "lOdbmwSk0",
@@ -5251,8 +5401,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5973918846?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "esaEkQN12",
@@ -5401,8 +5551,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5973012849?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "lKEVXlp95",
@@ -6548,11 +6698,11 @@
       "datePosted": "2026-11-16T19:25:48.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5968066405?se=8kk6uR_08RGlS_ufbkt3EA&utm_medium=api&utm_source=5da5f1c6&v=C0A5387C57C5C40D3D1E771EF3A2222B3B3CF5F8",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5968066405?se=gpJnZ_f08RG8CPNo8T9akA&utm_medium=api&utm_source=5da5f1c6&v=C0A5387C57C5C40D3D1E771EF3A2222B3B3CF5F8",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "ouOk0m_ho",
@@ -6823,11 +6973,11 @@
       "datePosted": "2026-11-16T11:56:11.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5967700270?se=kl9RyR_08RGcb_VXqF0NdQ&utm_medium=api&utm_source=5da5f1c6&v=78F1130FC0F5E4B58F5271CDCF9048C53DDFC60E",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5967700270?se=-EV0d_f08RGfZN4W33RShQ&utm_medium=api&utm_source=5da5f1c6&v=78F1130FC0F5E4B58F5271CDCF9048C53DDFC60E",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "kMspo2wQe",
@@ -6848,11 +6998,11 @@
       "datePosted": "2026-11-16T11:56:11.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5967700272?se=kl9RyR_08RGcb_VXqF0NdQ&utm_medium=api&utm_source=5da5f1c6&v=213E6B83702DEBBF6D4F0EDE6C26101D644F5DDF",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5967700272?se=-EV0d_f08RGfZN4W33RShQ&utm_medium=api&utm_source=5da5f1c6&v=213E6B83702DEBBF6D4F0EDE6C26101D644F5DDF",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "tl99PqiIe",
@@ -6898,11 +7048,11 @@
       "datePosted": "2026-11-16T11:54:33.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5967699806?se=kl9RyR_08RGcb_VXqF0NdQ&utm_medium=api&utm_source=5da5f1c6&v=FD52EFFEB178ADDA95ED99256B0F537194755D0C",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5967699806?se=-EV0d_f08RGfZN4W33RShQ&utm_medium=api&utm_source=5da5f1c6&v=FD52EFFEB178ADDA95ED99256B0F537194755D0C",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "qe9suWQHo",
@@ -7301,8 +7451,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5965404524?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "xW_SgFuxI",
@@ -7773,11 +7923,11 @@
       "datePosted": "2026-11-12T13:39:22.000Z",
       "datePostedBasis": "source",
       "closingDate": null,
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5963195910?se=OIeRwB_08RGcb_VXqF0NdQ&utm_medium=api&utm_source=5da5f1c6&v=07BC1F967780956B69120056CBFBFD71C4DBD378",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5963195910?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "DDDcPjI1y",
@@ -8426,8 +8576,8 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5960209598?utm_medium=api&utm_source=5da5f1c6",
       "source": "Adzuna",
       "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:28:55.308Z",
-      "lastSynced": "2026-12-09T22:28:55.308Z"
+      "lastChecked": "2026-12-11T00:12:45.347Z",
+      "lastSynced": "2026-12-11T00:12:45.347Z"
     },
     {
       "id": "oowEHclkP",
@@ -14005,31 +14155,6 @@
       "lastSynced": "2026-10-20T11:54:38.039Z"
     },
     {
-      "id": "Fo74ptUzA",
-      "slug": "employment-advisor-provider-the-growth-company-622419",
-      "title": "Employment Advisor",
-      "employer": "The Growth Company",
-      "location": "Liverpool",
-      "salary": "Salary not specified",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryPeriod": null,
-      "careerArea": "Employment Advice & Support",
-      "programme": "Restart",
-      "employmentType": "Permanent",
-      "workingPattern": "Other",
-      "summary": "Employment Advisor opportunity with The Growth Company, supporting employment outcomes through Restart or related employability delivery. Based in Liverpool.",
-      "description": "Employment Advisor opportunity with The Growth Company, supporting employment outcomes through Restart or related employability delivery. Based in Liverpool. This CareerPath listing is a concise factual summary of an official vacancy with The Growth Company. Please follow the application link to view the employer's original advert, full requirements and application details.",
-      "datePosted": null,
-      "datePostedBasis": "unverified",
-      "closingDate": "2026-12-10T23:59:59.999Z",
-      "applyUrl": "https://careers.growthco.uk/vacancy/employment-advisor-622419.html",
-      "source": "Provider: The Growth Company",
-      "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:31:08.254Z",
-      "lastSynced": "2026-12-09T22:31:08.254Z"
-    },
-    {
       "id": "VgoQU5JeF",
       "slug": "employment-advisor-youth-mentor-programme-provider-discovery-get-set-uk-5922129819",
       "title": "Employment Advisor - Youth Mentor Programme",
@@ -14303,31 +14428,6 @@
       "careerPathVacancy": false,
       "lastChecked": "2026-09-30T12:49:57.522Z",
       "lastSynced": "2026-09-30T12:49:57.522Z"
-    },
-    {
-      "id": "vk9Y7u09c",
-      "slug": "employment-specialist-provider-the-growth-company-617961",
-      "title": "Employment Specialist",
-      "employer": "The Growth Company",
-      "location": "Wirral",
-      "salary": "Salary not specified",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryPeriod": null,
-      "careerArea": "Employment Advice & Support",
-      "programme": "Connect to Work",
-      "employmentType": "Permanent",
-      "workingPattern": "Other",
-      "summary": "Employment Specialist opportunity with The Growth Company, supporting people into sustainable employment through Connect to Work. Based in Wirral.",
-      "description": "Employment Specialist opportunity with The Growth Company, supporting people into sustainable employment through Connect to Work. Based in Wirral. This CareerPath listing is a concise factual summary of an official vacancy with The Growth Company. Please follow the application link to view the employer's original advert, full requirements and application details.",
-      "datePosted": null,
-      "datePostedBasis": "unverified",
-      "closingDate": "2026-12-10T23:59:59.999Z",
-      "applyUrl": "https://careers.growthco.uk/vacancy/employment-specialist-621102.html",
-      "source": "Provider: The Growth Company",
-      "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:31:08.254Z",
-      "lastSynced": "2026-12-09T22:31:08.254Z"
     },
     {
       "id": "h9cAY2h42",
@@ -14778,31 +14878,6 @@
       "careerPathVacancy": false,
       "lastChecked": "2026-10-27T13:18:29.926Z",
       "lastSynced": "2026-10-27T13:18:29.926Z"
-    },
-    {
-      "id": "OWuYT66Ez",
-      "slug": "employment-specialist-provider-the-growth-company-619498",
-      "title": "Employment Specialist",
-      "employer": "The Growth Company",
-      "location": "Stoke-on-Trent",
-      "salary": "Salary not specified",
-      "salaryMin": 0,
-      "salaryMax": 0,
-      "salaryPeriod": null,
-      "careerArea": "Employment Advice & Support",
-      "programme": "Other Employability",
-      "employmentType": "Permanent",
-      "workingPattern": "Other",
-      "summary": "Employment Specialist opportunity with The Growth Company, supporting people towards sustainable employment. Based in Stoke-on-Trent.",
-      "description": "Employment Specialist opportunity with The Growth Company, supporting people towards sustainable employment. Based in Stoke-on-Trent. This CareerPath listing is a concise factual summary of an official vacancy with The Growth Company. Please follow the application link to view the employer's original advert, full requirements and application details.",
-      "datePosted": null,
-      "datePostedBasis": "unverified",
-      "closingDate": "2026-12-10T23:59:59.999Z",
-      "applyUrl": "https://careers.growthco.uk/vacancy/employment-specialist-619498.html",
-      "source": "Provider: The Growth Company",
-      "careerPathVacancy": false,
-      "lastChecked": "2026-12-09T22:31:08.254Z",
-      "lastSynced": "2026-12-09T22:31:08.254Z"
     },
     {
       "id": "uFzXwPlef",
