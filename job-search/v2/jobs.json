@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "careerpath-job-search-v2",
   "generatedAt": "2026-12-17T18:58:55.996Z",
-  "total": 742,
+  "total": 741,
   "jobs": [
     {
       "id": "Ul62IY2hh",
@@ -10353,31 +10353,6 @@
       "careerPathVacancy": false,
       "lastChecked": "2026-12-17T14:24:05.524Z",
       "lastSynced": "2026-12-09T22:30:14.579Z"
-    },
-    {
-      "id": "xH26SNBw_",
-      "slug": "service-delivery-manager-provider-discovery-maximus-57533747",
-      "title": "Service Delivery Manager",
-      "employer": "Maximus",
-      "location": "Stoke-on-Trent",
-      "salary": "£38,000",
-      "salaryMin": 38000,
-      "salaryMax": 38000,
-      "salaryPeriod": "annual",
-      "careerArea": "Operations, Service & Contract Management",
-      "programme": "Other Employability",
-      "employmentType": "Fixed Term",
-      "workingPattern": "Flexible",
-      "summary": "Service Delivery Manager opportunity with Maximus, leading employment, employability or skills service delivery. Based in Stoke-on-Trent.",
-      "description": "Service Delivery Manager opportunity with Maximus, leading employment, employability or skills service delivery. Based in Stoke-on-Trent. This CareerPath listing is a concise factual summary of a current external vacancy with Maximus. Please follow the application link to view the original advert, full requirements and application details.",
-      "datePosted": "2026-11-05T00:00:00.000Z",
-      "datePostedBasis": "source",
-      "closingDate": "2026-12-17T23:59:59.999Z",
-      "applyUrl": "https://www.reed.co.uk/jobs/service-delivery-manager/57533747",
-      "source": "Provider Discovery: Maximus",
-      "careerPathVacancy": false,
-      "lastChecked": "2026-11-12T16:05:09.171Z",
-      "lastSynced": "2026-11-12T16:05:09.171Z"
     },
     {
       "id": "Zqzq7_tsu",
